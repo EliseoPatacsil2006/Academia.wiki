@@ -1,7 +1,7 @@
 Academia
 
 
-Seek treasure that is grounded in truth on the grooves of Academia. 
+Seek treasure that is grounded in truth on the Grooves of Academia. 
 
 
 
