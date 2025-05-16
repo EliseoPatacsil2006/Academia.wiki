@@ -1,10 +1,7 @@
-Welcome to the Academia!
+Academia
 
 
-
-
-
-Seek treasure that is grounded in truth. 
+Seek treasure that is grounded in truth on the grooves of Academia. 
 
 
 
